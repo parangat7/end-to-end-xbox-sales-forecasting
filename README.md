@@ -114,3 +114,6 @@ This project demonstrates:
 Parangat Thakur
 M.E. Computer Science (AI / ML)
 Open to remote Machine Learning opportunities
+
+## 🔗 Live Demo
+👉 https://xbox360mcx.streamlit.app
